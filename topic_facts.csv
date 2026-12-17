@@ -1,0 +1,83 @@
+fact_id,subject,topic,fact,difficulty
+F001,DBMS,Keys,A primary key uniquely identifies each row in a table.,Easy
+F002,DBMS,Keys,A primary key cannot contain NULL values.,Easy
+F003,DBMS,Keys,"A foreign key references a primary key or unique key, usually in another table.",Medium
+F004,DBMS,Keys,A candidate key is a minimal set of attributes that uniquely identifies a row.,Medium
+F005,DBMS,Keys,A composite key consists of two or more columns.,Medium
+F006,DBMS,Keys,A superkey is any set of attributes that uniquely identifies a row.,Hard
+F007,DBMS,Normalization,Normalization reduces data redundancy in a database.,Easy
+F008,DBMS,Normalization,First normal form requires every attribute value to be atomic.,Medium
+F009,DBMS,Normalization,Second normal form removes partial dependencies of non-prime attributes on a candidate key.,Medium
+F010,DBMS,Normalization,Third normal form removes transitive dependencies of non-prime attributes on candidate keys.,Hard
+F011,DBMS,Normalization,"In Boyce-Codd normal form, the determinant of every non-trivial functional dependency is a superkey.",Hard
+F012,DBMS,Normalization,Fourth normal form deals with multivalued dependencies.,Hard
+F013,DBMS,Transactions,The COMMIT command permanently saves the changes made by a transaction.,Easy
+F014,DBMS,Transactions,The ROLLBACK command undoes uncommitted changes of a transaction.,Easy
+F015,DBMS,Transactions,Atomicity means a transaction is completed entirely or not at all.,Medium
+F016,DBMS,Transactions,Durability means committed changes survive system failures.,Medium
+F017,DBMS,Transactions,Isolation controls how concurrent transactions see each other's changes.,Medium
+F018,DBMS,Transactions,Two-phase locking has a growing phase and a shrinking phase.,Hard
+F019,DBMS,Transactions,A dirty read occurs when a transaction reads uncommitted data written by another transaction.,Hard
+F020,DBMS,SQL,The SELECT statement retrieves data from a database.,Easy
+F021,DBMS,SQL,The WHERE clause filters rows before grouping.,Easy
+F022,DBMS,SQL,The HAVING clause filters groups created by GROUP BY.,Medium
+F023,DBMS,SQL,The TRUNCATE command removes all rows from a table but keeps its structure.,Easy
+F024,DBMS,SQL,An INNER JOIN returns only the rows that satisfy the join condition.,Medium
+F025,DBMS,SQL,A LEFT OUTER JOIN returns all rows from the left table and matching rows from the right table.,Medium
+F026,DBMS,SQL,The UNION operator removes duplicate rows from the combined result.,Medium
+F027,DBMS,SQL,A correlated subquery refers to columns of the outer query.,Hard
+F028,DBMS,SQL,A clustered index determines the order in which table rows are stored.,Hard
+F029,Operating Systems,Processes,A process is a program in execution.,Easy
+F030,Operating Systems,Processes,The process control block stores information about a process.,Easy
+F031,Operating Systems,Processes,Threads of the same process share its address space.,Medium
+F032,Operating Systems,Processes,A context switch saves the state of one process and loads the state of another.,Medium
+F033,Operating Systems,Processes,A zombie process has finished execution but still has an entry in the process table.,Medium
+F034,Operating Systems,Processes,"In Unix, the fork system call creates a new child process.",Medium
+F035,Operating Systems,Scheduling,First Come First Served scheduling runs processes in order of arrival.,Easy
+F036,Operating Systems,Scheduling,Round Robin scheduling gives each process a fixed time quantum.,Medium
+F037,Operating Systems,Scheduling,Shortest Job First gives the minimum average waiting time for processes available at the same time.,Medium
+F038,Operating Systems,Scheduling,Starvation occurs when a process waits indefinitely for a resource.,Medium
+F039,Operating Systems,Scheduling,Aging prevents starvation by gradually raising the priority of waiting processes.,Hard
+F040,Operating Systems,Scheduling,The convoy effect occurs in FCFS when short processes wait behind a long process.,Hard
+F041,Operating Systems,Deadlock,A deadlock is a state where processes wait forever for resources held by each other.,Easy
+F042,Operating Systems,Deadlock,"Deadlock requires mutual exclusion, hold and wait, no preemption and circular wait.",Medium
+F043,Operating Systems,Deadlock,The Banker's algorithm is used for deadlock avoidance.,Medium
+F044,Operating Systems,Deadlock,"With single-instance resources, a cycle in the resource allocation graph means deadlock.",Hard
+F045,Operating Systems,Deadlock,A semaphore is an integer variable accessed through atomic wait and signal operations.,Medium
+F046,Operating Systems,Deadlock,A critical section is code that accesses shared resources.,Medium
+F047,Operating Systems,Memory,RAM is volatile.,Easy
+F048,Operating Systems,Memory,Virtual memory lets a process use more memory than is physically available.,Easy
+F049,Operating Systems,Memory,Paging divides logical memory into fixed-size pages.,Medium
+F050,Operating Systems,Memory,Segmentation divides memory into variable-sized logical units.,Medium
+F051,Operating Systems,Memory,A page fault occurs when a referenced page is not in main memory.,Medium
+F052,Operating Systems,Memory,Thrashing occurs when a system spends more time paging than executing.,Hard
+F053,Operating Systems,Memory,A translation lookaside buffer caches recent page table entries.,Hard
+F054,Operating Systems,Memory,Belady's anomaly means more page frames can cause more page faults under FIFO.,Hard
+F055,Operating Systems,Memory,Paging avoids external fragmentation but can cause internal fragmentation.,Hard
+F056,Networks,Models,The OSI model has seven layers.,Easy
+F057,Networks,Models,The physical layer transmits raw bits over a medium.,Easy
+F058,Networks,Models,The data link layer organises bits into frames.,Medium
+F059,Networks,Models,The network layer is responsible for logical addressing and routing.,Medium
+F060,Networks,Models,The transport layer provides process-to-process delivery.,Medium
+F061,Networks,Protocols,HTTP is used to transfer web pages.,Easy
+F062,Networks,Protocols,DNS translates domain names into IP addresses.,Easy
+F063,Networks,Protocols,SMTP is used to send email.,Easy
+F064,Networks,Protocols,DHCP automatically assigns IP addresses to devices.,Medium
+F065,Networks,Protocols,ARP maps an IPv4 address to a MAC address.,Medium
+F066,Networks,Protocols,UDP does not guarantee delivery or ordering of datagrams.,Medium
+F067,Networks,Protocols,TCP establishes a connection using a three-way handshake.,Medium
+F068,Networks,Protocols,HTTPS uses TLS to encrypt HTTP communication.,Medium
+F069,Networks,Protocols,TCP flow control uses a sliding window.,Hard
+F070,Networks,Protocols,FTP is used to transfer files between computers.,Easy
+F071,Networks,Protocols,ICMP is used to report network errors.,Medium
+F072,Networks,Protocols,SSH provides encrypted remote login.,Medium
+F073,Networks,Addressing and Devices,An IPv4 address is 32 bits long.,Easy
+F074,Networks,Addressing and Devices,An IPv6 address is 128 bits long.,Easy
+F075,Networks,Addressing and Devices,A MAC address is 48 bits long.,Easy
+F076,Networks,Addressing and Devices,A router forwards packets between different networks.,Medium
+F077,Networks,Addressing and Devices,A switch forwards frames using MAC addresses.,Medium
+F078,Networks,Addressing and Devices,A hub repeats incoming signals to all other ports.,Medium
+F079,Networks,Addressing and Devices,A /24 IPv4 subnet contains 256 addresses.,Hard
+F080,Networks,Addressing and Devices,The IPv4 loopback address block is 127.0.0.0/8.,Hard
+F081,Networks,Edge Test,TCP is a connection-oriented protocol.,Easy
+F082,Networks,Edge Test,TCP is a connectionless protocol.,Easy
